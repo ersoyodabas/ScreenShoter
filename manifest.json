@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Hızlı Ekran Yakalayıcı",
+  "version": "1.0",
+  "description": "Aktif sekmenin ekran görüntüsünü alır ve kaydeder.",
+  "permissions": [
+    "activeTab",
+    "downloads"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
